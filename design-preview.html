@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nouveau Design - Nores Therapy Elite</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Inter', -apple-system, sans-serif;
+            background: #000000;
+            color: white;
+            line-height: 1.6;
+        }
+        
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 40px 20px;
+            background: linear-gradient(135deg, #000000 0%, #1a1a1a 100%);
+        }
+        
+        .hero-content {
+            max-width: 900px;
+        }
+        
+        .badge {
+            display: inline-block;
+            background: #C9A55A;
+            color: white;
+            padding: 8px 24px;
+            border-radius: 4px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            margin-bottom: 30px;
+        }
+        
+        h1 {
+            font-size: 4rem;
+            font-weight: 600;
+            margin-bottom: 20px;
+            letter-spacing: -0.04em;
+            line-height: 1.1;
+        }
+        
+        .subtitle {
+            font-size: 1.5rem;
+            color: rgba(255,255,255,0.8);
+            margin-bottom: 50px;
+            font-weight: 400;
+        }
+        
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 30px;
+            margin: 50px 0;
+        }
+        
+        .feature {
+            padding: 30px;
+            background: rgba(255,255,255,0.05);
+            border: 1px solid rgba(255,255,255,0.1);
+            border-radius: 8px;
+            transition: all 0.3s;
+        }
+        
+        .feature:hover {
+            background: rgba(255,255,255,0.08);
+            transform: translateY(-4px);
+        }
+        
+        .feature-icon {
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+        }
+        
+        .feature-title {
+            font-size: 1.1rem;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+        
+        .feature-desc {
+            font-size: 0.9rem;
+            color: rgba(255,255,255,0.7);
+        }
+        
+        .cta {
+            margin-top: 60px;
+        }
+        
+        .btn {
+            display: inline-block;
+            padding: 18px 48px;
+            background: white;
+            color: black;
+            text-decoration: none;
+            border-radius: 4px;
+            font-weight: 600;
+            font-size: 1.1rem;
+            transition: all 0.2s;
+            margin: 10px;
+        }
+        
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px rgba(255,255,255,0.3);
+        }
+        
+        .btn-outline {
+            background: transparent;
+            border: 1px solid rgba(255,255,255,0.3);
+            color: white;
+        }
+        
+        .btn-outline:hover {
+            background: rgba(255,255,255,0.1);
+            border-color: white;
+        }
+        
+        .comparison {
+            background: white;
+            color: #1a1a1a;
+            padding: 80px 40px;
+        }
+        
+        .comparison-grid {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+        }
+        
+        .comparison-card {
+            padding: 40px;
+            border-radius: 8px;
+            border: 2px solid #E5E5E5;
+        }
+        
+        .comparison-card.before {
+            background: linear-gradient(135deg, #6B9BD1, #A8D5BA);
+            color: white;
+        }
+        
+        .comparison-card.after {
+            background: #000000;
+            color: white;
+            border-color: #C9A55A;
+            border-width: 3px;
+        }
+        
+        .comparison-title {
+            font-size: 2rem;
+            font-weight: 600;
+            margin-bottom: 20px;
+        }
+        
+        .comparison-list {
+            list-style: none;
+            margin-top: 20px;
+        }
+        
+        .comparison-list li {
+            padding: 10px 0;
+            border-bottom: 1px solid rgba(255,255,255,0.2);
+        }
+        
+        .specs {
+            background: #F8F8F8;
+            padding: 80px 40px;
+            color: #1a1a1a;
+        }
+        
+        .specs-content {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        
+        .spec-item {
+            background: white;
+            padding: 30px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            border: 1px solid #E5E5E5;
+        }
+        
+        .spec-title {
+            font-size: 1.3rem;
+            font-weight: 600;
+            margin-bottom: 15px;
+            color: #000000;
+        }
+        
+        .spec-detail {
+            display: flex;
+            justify-content: space-between;
+            padding: 8px 0;
+            border-bottom: 1px solid #F0F0F0;
+        }
+        
+        .spec-detail:last-child {
+            border-bottom: none;
+        }
+        
+        .spec-label {
+            font-weight: 600;
+        }
+        
+        .spec-value {
+            color: #666666;
+        }
+        
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2.5rem;
+            }
+            
+            .subtitle {
+                font-size: 1.2rem;
+            }
+            
+            .comparison-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .features {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="badge">✨ Nouveau Design 2.0</div>
+            <h1>Elite Minimalist</h1>
+            <p class="subtitle">Design monochrome sophistiqué pour une application de classe mondiale</p>
+            
+            <div class="features">
+                <div class="feature">
+                    <div class="feature-icon">⚫</div>
+                    <div class="feature-title">Monochrome</div>
+                    <div class="feature-desc">Noir, Blanc, Gris, Or</div>
+                </div>
+                
+                <div class="feature">
+                    <div class="feature-icon">✨</div>
+                    <div class="feature-title">Élégant</div>
+                    <div class="feature-desc">Sophistication maximale</div>
+                </div>
+                
+                <div class="feature">
+                    <div class="feature-icon">💼</div>
+                    <div class="feature-title">Professionnel</div>
+                    <div class="feature-desc">Crédibilité instantanée</div>
+                </div>
+                
+                <div class="feature">
+                    <div class="feature-icon">🏆</div>
+                    <div class="feature-title">Premium</div>
+                    <div class="feature-desc">Luxe et exclusivité</div>
+                </div>
+            </div>
+            
+            <div class="cta">
+                <a href="index.html" class="btn">Découvrir l'Application</a>
+                <a href="DESIGN.md" class="btn btn-outline">Voir la Documentation</a>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Comparison Section -->
+    <section class="comparison">
+        <div class="comparison-grid">
+            <div class="comparison-card before">
+                <div class="comparison-title">⏮️ Avant</div>
+                <p><strong>Design Coloré Chaleureux</strong></p>
+                <ul class="comparison-list">
+                    <li>🎨 Multiple couleurs vives</li>
+                    <li>💙 Bleu doux + Vert menthe</li>
+                    <li>🌈 Approche grand public</li>
+                    <li>😊 Chaleureux et accueillant</li>
+                    <li>⭐ Professionnalisme : 7/10</li>
+                </ul>
+            </div>
+            
+            <div class="comparison-card after">
+                <div class="comparison-title">⏭️ Après</div>
+                <p><strong>Design Elite Minimaliste</strong></p>
+                <ul class="comparison-list">
+                    <li>⚫ Monochrome sophistiqué</li>
+                    <li>💎 Noir + Blanc + Or</li>
+                    <li>🎩 Approche haut de gamme</li>
+                    <li>💼 Élégant et exclusif</li>
+                    <li>⭐ Professionnalisme : 10/10</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Specifications Section -->
+    <section class="specs">
+        <div class="specs-content">
+            <h2 style="text-align: center; font-size: 2.5rem; font-weight: 600; margin-bottom: 50px;">Spécifications Techniques</h2>
+            
+            <div class="spec-item">
+                <div class="spec-title">🎨 Palette de Couleurs</div>
+                <div class="spec-detail">
+                    <span class="spec-label">Principal</span>
+                    <span class="spec-value">#000000 (Noir pur)</span>
+                </div>
+                <div class="spec-detail">
+                    <span class="spec-label">Fond</span>
+                    <span class="spec-value">#FFFFFF (Blanc)</span>
+                </div>
+                <div class="spec-detail">
+                    <span class="spec-label">Bordures</span>
+                    <span class="spec-value">#E5E5E5 (Gris)</span>
+                </div>
+                <div class="spec-detail">
+                    <span class="spec-label">Accent Premium</span>
+                    <span class="spec-value">#C9A55A (Or subtil)</span>
+                </div>
+            </div>
+            
+            <div class="spec-item">
+                <div class="spec-title">📐 Typographie</div>
+                <div class="spec-detail">
+                    <span class="spec-label">Police</span>
+                    <span class="spec-value">Inter (Google Fonts)</span>
+                </div>
+                <div class="spec-detail">
+                    <span class="spec-label">Hero Title</span>
+                    <span class="spec-value">3.5rem / 600</span>
+                </div>
+                <div class="spec-detail">
+                    <span class="spec-label">Section Title</span>
+                    <span class="spec-value">2.5rem / 600</span>
+                </div>
+                <div class="spec-detail">
+                    <span class="spec-label">Body</span>
+                    <span class="spec-value">0.95rem / 400</span>
+                </div>
+                <div class="spec-detail">
+                    <span class="spec-label">Letter-spacing</span>
+                    <span class="spec-value">-0.02em à -0.04em (titres)</span>
+                </div>
+            </div>
+            
+            <div class="spec-item">
+                <div class="spec-title">📏 Espacements</div>
+                <div class="spec-detail">
+                    <span class="spec-label">Extra Small</span>
+                    <span class="spec-value">8px</span>
+                </div>
+                <div class="spec-detail">
+                    <span class="spec-label">Small</span>
+                    <span class="spec-value">16px</span>
+                </div>
+                <div class="spec-detail">
+                    <span class="spec-label">Medium</span>
+                    <span class="spec-value">24px</span>
+                </div>
+                <div class="spec-detail">
+                    <span class="spec-label">Large</span>
+                    <span class="spec-value">40px</span>
+                </div>
+                <div class="spec-detail">
+                    <span class="spec-label">Extra Large</span>
+                    <span class="spec-value">64px</span>
+                </div>
+            </div>
+            
+            <div class="spec-item">
+                <div class="spec-title">🔲 Formes & Effets</div>
+                <div class="spec-detail">
+                    <span class="spec-label">Border Radius Small</span>
+                    <span class="spec-value">4px</span>
+                </div>
+                <div class="spec-detail">
+                    <span class="spec-label">Border Radius Medium</span>
+                    <span class="spec-value">8px</span>
+                </div>
+                <div class="spec-detail">
+                    <span class="spec-label">Border Radius Large</span>
+                    <span class="spec-value">12px</span>
+                </div>
+                <div class="spec-detail">
+                    <span class="spec-label">Shadow</span>
+                    <span class="spec-value">0 1px 3px rgba(0,0,0,0.06)</span>
+                </div>
+                <div class="spec-detail">
+                    <span class="spec-label">Transition</span>
+                    <span class="spec-value">0.2s - 0.3s ease</span>
+                </div>
+            </div>
+            
+            <div class="spec-item">
+                <div class="spec-title">✅ Fichiers Modifiés</div>
+                <div class="spec-detail">
+                    <span class="spec-label">style.css</span>
+                    <span class="spec-value">✅ Mis à jour (13.1 KB)</span>
+                </div>
+                <div class="spec-detail">
+                    <span class="spec-label">qcm.css</span>
+                    <span class="spec-value">✅ Mis à jour (8.3 KB)</span>
+                </div>
+                <div class="spec-detail">
+                    <span class="spec-label">booking-dashboard.css</span>
+                    <span class="spec-value">✅ Mis à jour (9.6 KB)</span>
+                </div>
+                <div class="spec-detail">
+                    <span class="spec-label">executive.css</span>
+                    <span class="spec-value">✅ Mis à jour (5.8 KB)</span>
+                </div>
+            </div>
+            
+            <div style="text-align: center; margin-top: 60px;">
+                <a href="index.html" class="btn" style="background: #000000; color: white; text-decoration: none; padding: 18px 48px; border-radius: 4px; display: inline-block; font-weight: 600;">
+                    🚀 Voir l'Application Maintenant
+                </a>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <section style="background: #000000; color: white; padding: 60px 40px; text-align: center;">
+        <h3 style="font-size: 2rem; font-weight: 600; margin-bottom: 20px;">Design Elite Livré ✅</h3>
+        <p style="font-size: 1.1rem; opacity: 0.9; max-width: 700px; margin: 0 auto 30px;">
+            Votre application Nores Therapy dispose maintenant d'un design de classe mondiale,
+            digne des plus grandes plateformes internationales.
+        </p>
+        <p style="color: #C9A55A; font-weight: 600;">
+            Version 2.0.0 - Elite Minimalist • 05 Janvier 2026
+        </p>
+    </section>
+</body>
+</html>

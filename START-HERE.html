@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🚀 Redirection - Nores Therapy</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            background: linear-gradient(135deg, #0F1419 0%, #1A2332 100%);
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            text-align: center;
+        }
+        
+        .container {
+            max-width: 600px;
+            padding: 40px;
+            background: rgba(26, 35, 50, 0.8);
+            border-radius: 20px;
+            box-shadow: 0 8px 32px rgba(0,0,0,0.4);
+        }
+        
+        h1 {
+            font-size: 2.5rem;
+            color: #7FE5CC;
+            margin-bottom: 20px;
+        }
+        
+        .btn-group {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            margin-top: 40px;
+        }
+        
+        .btn {
+            display: block;
+            padding: 20px 40px;
+            background: linear-gradient(90deg, #7FE5CC, #14B8A6);
+            color: #0F1419;
+            text-decoration: none;
+            border-radius: 12px;
+            font-weight: 700;
+            font-size: 1.2rem;
+            transition: all 0.3s;
+            box-shadow: 0 4px 16px rgba(127,229,204,0.3);
+        }
+        
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 24px rgba(127,229,204,0.5);
+        }
+        
+        .btn.secondary {
+            background: rgba(255,255,255,0.1);
+            color: white;
+        }
+        
+        .countdown {
+            font-size: 1.2rem;
+            color: #94A3B8;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🚀 Nores Therapy</h1>
+        <p style="font-size: 1.2rem; color: #94A3B8;">Choisissez ce que vous voulez voir :</p>
+        
+        <div class="btn-group">
+            <a href="recapitulatif-complet.html" class="btn">
+                📊 Voir le Récapitulatif Complet
+            </a>
+            
+            <a href="index.html" class="btn secondary">
+                🌐 Ouvrir le Site Principal
+            </a>
+            
+            <a href="modifications-preview.html" class="btn secondary">
+                🎨 Session 1 - Design & Promotions
+            </a>
+            
+            <a href="modifications-linguistiques-preview.html" class="btn secondary">
+                🌍 Session 2 - Améliorations Linguistiques
+            </a>
+        </div>
+        
+        <p class="countdown">
+            ⏱️ Redirection automatique vers le récapitulatif dans <span id="timer">5</span> secondes...
+        </p>
+    </div>
+    
+    <script>
+        let countdown = 5;
+        const timerElement = document.getElementById('timer');
+        
+        const interval = setInterval(() => {
+            countdown--;
+            timerElement.textContent = countdown;
+            
+            if (countdown <= 0) {
+                clearInterval(interval);
+                window.location.href = 'recapitulatif-complet.html';
+            }
+        }, 1000);
+    </script>
+</body>
+</html>

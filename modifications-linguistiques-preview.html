@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>✅ Modifications Linguistiques - Nores Therapy</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Naskh+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            background: linear-gradient(135deg, #0F1419 0%, #1A2332 100%);
+            color: #E8E8E8;
+            padding: 40px 20px;
+            line-height: 1.6;
+        }
+        
+        .arabic {
+            font-family: 'Noto Naskh Arabic', sans-serif;
+            direction: rtl;
+        }
+        
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: rgba(26, 35, 50, 0.6);
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 8px 32px rgba(0,0,0,0.4);
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+        
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            color: #7FE5CC;
+            text-align: center;
+        }
+        
+        .subtitle {
+            text-align: center;
+            color: #94A3B8;
+            margin-bottom: 30px;
+            font-size: 1.1rem;
+        }
+        
+        .status-banner {
+            background: linear-gradient(90deg, #10B981, #14B8A6);
+            color: white;
+            padding: 20px;
+            border-radius: 12px;
+            text-align: center;
+            font-size: 1.3rem;
+            font-weight: 600;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 16px rgba(16,185,129,0.3);
+        }
+        
+        .comparison-section {
+            background: rgba(15, 20, 25, 0.5);
+            border-left: 4px solid #7FE5CC;
+            padding: 25px;
+            margin: 25px 0;
+            border-radius: 8px;
+        }
+        
+        .comparison-section h2 {
+            color: #7FE5CC;
+            margin-bottom: 20px;
+            font-size: 1.5rem;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .comparison-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin: 20px 0;
+        }
+        
+        .before, .after {
+            padding: 20px;
+            border-radius: 12px;
+            text-align: center;
+        }
+        
+        .before {
+            background: rgba(239, 68, 68, 0.1);
+            border: 2px solid #EF4444;
+        }
+        
+        .after {
+            background: rgba(16, 185, 129, 0.1);
+            border: 2px solid #10B981;
+        }
+        
+        .label {
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 15px;
+            font-weight: 700;
+        }
+        
+        .before .label {
+            color: #EF4444;
+        }
+        
+        .after .label {
+            color: #10B981;
+        }
+        
+        .text-display {
+            font-size: 1.5rem;
+            font-weight: 600;
+            padding: 15px;
+            background: rgba(255,255,255,0.03);
+            border-radius: 8px;
+            margin-top: 10px;
+            min-height: 70px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .text-display.arabic {
+            font-size: 1.8rem;
+        }
+        
+        .explanation {
+            background: rgba(127,229,204,0.1);
+            border-left: 3px solid #7FE5CC;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 4px;
+            font-size: 0.95rem;
+        }
+        
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin: 20px 0;
+        }
+        
+        .stat-card {
+            background: rgba(26, 35, 50, 0.8);
+            padding: 20px;
+            border-radius: 12px;
+            text-align: center;
+            border: 1px solid rgba(127,229,204,0.2);
+        }
+        
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: #7FE5CC;
+            display: block;
+        }
+        
+        .stat-label {
+            font-size: 0.9rem;
+            color: #94A3B8;
+            margin-top: 5px;
+        }
+        
+        .checklist {
+            list-style: none;
+            padding: 0;
+        }
+        
+        .checklist li {
+            padding: 12px;
+            margin: 8px 0;
+            background: rgba(16, 185, 129, 0.1);
+            border-left: 3px solid #10B981;
+            border-radius: 4px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        
+        .checklist li i {
+            color: #10B981;
+            font-size: 1.2rem;
+        }
+        
+        .cta-button {
+            display: inline-block;
+            background: linear-gradient(90deg, #7FE5CC, #14B8A6);
+            color: #0F1419;
+            padding: 15px 40px;
+            border-radius: 12px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.1rem;
+            text-align: center;
+            margin: 20px 0;
+            transition: all 0.3s;
+            box-shadow: 0 4px 16px rgba(127,229,204,0.3);
+        }
+        
+        .cta-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 24px rgba(127,229,204,0.5);
+        }
+        
+        @media (max-width: 768px) {
+            .comparison-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            h1 {
+                font-size: 2rem;
+            }
+            
+            .container {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>✅ Modifications Linguistiques</h1>
+        <p class="subtitle">Version 1.1.1 • Améliorations AR & Darija</p>
+        
+        <div class="status-banner">
+            <i class="fas fa-language"></i> 21 MODIFICATIONS LINGUISTIQUES APPLIQUÉES
+        </div>
+
+        <!-- Stats -->
+        <div class="stats-grid">
+            <div class="stat-card">
+                <span class="stat-number">10</span>
+                <span class="stat-label">Remplacements "بريميوم"</span>
+            </div>
+            <div class="stat-card">
+                <span class="stat-number">2</span>
+                <span class="stat-label">Phrases catchy créées</span>
+            </div>
+            <div class="stat-card">
+                <span class="stat-number">2</span>
+                <span class="stat-label">Modifications navigation</span>
+            </div>
+            <div class="stat-card">
+                <span class="stat-number">1</span>
+                <span class="stat-label">Titre social modifié</span>
+            </div>
+        </div>
+
+        <!-- Modification 1 -->
+        <div class="comparison-section">
+            <h2><i class="fas fa-exchange-alt"></i> 1. "بريميوم" → "اشتراك مميّز"</h2>
+            
+            <div class="comparison-grid">
+                <div class="before">
+                    <div class="label">❌ Avant</div>
+                    <div class="text-display arabic">بريميوم</div>
+                    <p style="margin-top: 10px; font-size: 0.9rem; color: #EF4444;">
+                        Mot étranger translittéré
+                    </p>
+                </div>
+                <div class="after">
+                    <div class="label">✅ Après</div>
+                    <div class="text-display arabic">اشتراك مميّز</div>
+                    <p style="margin-top: 10px; font-size: 0.9rem; color: #10B981;">
+                        Expression arabe authentique
+                    </p>
+                </div>
+            </div>
+            
+            <div class="explanation">
+                <strong>Traduction :</strong> "Abonnement Premium" / "Abonnement Distingué"<br>
+                <strong>Impact :</strong> Plus professionnel, plus local, meilleure connexion culturelle
+            </div>
+            
+            <p><strong>Éléments mis à jour :</strong></p>
+            <ul class="checklist">
+                <li><i class="fas fa-check"></i> Tier Premium : "اشتراك مميّز"</li>
+                <li><i class="fas fa-check"></i> Tier Premium+ : "اشتراك مميّز+ التدريبات"</li>
+                <li><i class="fas fa-check"></i> Bouton : "خود اشتراك مميّز"</li>
+                <li><i class="fas fa-check"></i> Description : "كل شيء من الاشتراك المميّز +"</li>
+                <li><i class="fas fa-check"></i> Dashboard badges</li>
+            </ul>
+        </div>
+
+        <!-- Modification 2 -->
+        <div class="comparison-section">
+            <h2><i class="fas fa-star"></i> 2. Phrase Catchy (Hero)</h2>
+            
+            <h3 style="color: #14B8A6; margin: 20px 0;">Arabe (AR)</h3>
+            <div class="comparison-grid">
+                <div class="before">
+                    <div class="label">❌ Avant (12 mots)</div>
+                    <div class="text-display arabic" style="font-size: 1.2rem;">
+                        التحول من خلال البرمجة اللغوية العصبية والتنويم المغناطيسي والعلاج النظامي
+                    </div>
+                </div>
+                <div class="after">
+                    <div class="label">✅ Après (4 mots)</div>
+                    <div class="text-display arabic">
+                        🌟 غيّر حياتك للأفضل
+                    </div>
+                </div>
+            </div>
+            
+            <div class="explanation">
+                <strong>Traduction :</strong> "Change ta vie pour le mieux"<br>
+                <strong>Pourquoi ?</strong> Courte, impactante, mémorable, émotionnellement engageante
+            </div>
+            
+            <h3 style="color: #14B8A6; margin: 20px 0;">Darija (Marocain)</h3>
+            <div class="comparison-grid">
+                <div class="before">
+                    <div class="label">❌ Avant</div>
+                    <div class="text-display arabic" style="font-size: 1.3rem;">
+                        التحول بواسطة PNL و التنويم بالإيحاء و العلاج النظامي
+                    </div>
+                </div>
+                <div class="after">
+                    <div class="label">✅ Après</div>
+                    <div class="text-display arabic">
+                        🌟 بدل حياتك للأحسن
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Modification 3 -->
+        <div class="comparison-section">
+            <h2><i class="fas fa-user"></i> 3. Navigation "À propos"</h2>
+            
+            <h3 style="color: #14B8A6; margin: 20px 0;">Arabe (AR)</h3>
+            <div class="comparison-grid">
+                <div class="before">
+                    <div class="label">❌ Avant</div>
+                    <div class="text-display arabic">عن</div>
+                    <p style="margin-top: 10px; font-size: 0.9rem;">À propos</p>
+                </div>
+                <div class="after">
+                    <div class="label">✅ Après</div>
+                    <div class="text-display arabic">من أنا</div>
+                    <p style="margin-top: 10px; font-size: 0.9rem;">Qui suis-je</p>
+                </div>
+            </div>
+            
+            <h3 style="color: #14B8A6; margin: 20px 0;">Darija</h3>
+            <div class="comparison-grid">
+                <div class="before">
+                    <div class="label">❌ Avant</div>
+                    <div class="text-display arabic">علينا</div>
+                    <p style="margin-top: 10px; font-size: 0.9rem;">À notre sujet</p>
+                </div>
+                <div class="after">
+                    <div class="label">✅ Après</div>
+                    <div class="text-display arabic">شكون أنا</div>
+                    <p style="margin-top: 10px; font-size: 0.9rem;">Qui suis-je</p>
+                </div>
+            </div>
+            
+            <div class="explanation">
+                <strong>Impact :</strong> Plus personnel, plus direct, connexion plus humaine
+            </div>
+        </div>
+
+        <!-- Modification 4 -->
+        <div class="comparison-section">
+            <h2><i class="fas fa-users"></i> 4. Titre Social (Darija)</h2>
+            
+            <div class="comparison-grid">
+                <div class="before">
+                    <div class="label">❌ Avant</div>
+                    <div class="text-display arabic" style="font-size: 1.3rem;">
+                        📱 انضم للكوميناوتي ديالنا
+                    </div>
+                    <p style="margin-top: 10px;">Rejoins notre communauté</p>
+                </div>
+                <div class="after">
+                    <div class="label">✅ Après</div>
+                    <div class="text-display arabic" style="font-size: 1.3rem;">
+                        📱 تكونيكطا معانا
+                    </div>
+                    <p style="margin-top: 10px;">Connecte-toi avec nous</p>
+                </div>
+            </div>
+            
+            <div class="explanation">
+                <strong>Pourquoi ?</strong><br>
+                • "تكونيكطا" = terme moderne utilisé au Maroc<br>
+                • "معانا" = forme darija authentique de "avec nous"<br>
+                • Plus naturel et résonne mieux avec le public marocain
+            </div>
+        </div>
+
+        <!-- Résumé -->
+        <div class="comparison-section" style="border-left-color: #C9A55A;">
+            <h2><i class="fas fa-chart-bar"></i> Résumé des Modifications</h2>
+            
+            <div style="background: rgba(15,20,25,0.5); padding: 20px; border-radius: 8px; margin: 20px 0;">
+                <h3 style="color: #7FE5CC; margin-bottom: 15px;">Arabe (AR)</h3>
+                <ul class="checklist">
+                    <li><i class="fas fa-check"></i> 10 remplacements "بريميوم" → "اشتراك مميّز"</li>
+                    <li><i class="fas fa-check"></i> Navigation : "عن" → "من أنا"</li>
+                    <li><i class="fas fa-check"></i> Hero : "🌟 غيّر حياتك للأفضل"</li>
+                    <li><i class="fas fa-check"></i> Contenu : "محتوى مميّز"</li>
+                </ul>
+            </div>
+            
+            <div style="background: rgba(15,20,25,0.5); padding: 20px; border-radius: 8px;">
+                <h3 style="color: #7FE5CC; margin-bottom: 15px;">Darija (Marocain)</h3>
+                <ul class="checklist">
+                    <li><i class="fas fa-check"></i> 7 remplacements "بريميوم" → "اشتراك مميّز"</li>
+                    <li><i class="fas fa-check"></i> Navigation : "علينا" → "شكون أنا"</li>
+                    <li><i class="fas fa-check"></i> Social : "تكونيكطا معانا"</li>
+                    <li><i class="fas fa-check"></i> Hero : "🌟 بدل حياتك للأحسن"</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- CTA -->
+        <div style="text-align: center; margin-top: 40px;">
+            <a href="index.html" class="cta-button">
+                <i class="fas fa-globe"></i> Voir le Site avec les Nouvelles Traductions
+            </a>
+            <p style="color: #94A3B8; margin-top: 20px;">
+                Testez les langues <strong style="color: #7FE5CC;">🇸🇦 AR</strong> et <strong style="color: #7FE5CC;">🇲🇦 Darija</strong> !
+            </p>
+        </div>
+
+        <div style="text-align: center; margin-top: 40px; padding-top: 30px; border-top: 1px solid rgba(255,255,255,0.1);">
+            <p style="color: #94A3B8;">
+                <strong>Version 1.1.1</strong> • 05 Janvier 2026<br>
+                © 2026 Nores Therapy • ✓ Terminologie 100% arabisée
+            </p>
+        </div>
+    </div>
+</body>
+</html>

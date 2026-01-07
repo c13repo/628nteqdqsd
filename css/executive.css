@@ -1,0 +1,297 @@
+/* Executive Page Modern Dark Style */
+
+.executive-wrapper {
+    min-height: 100vh;
+    padding: var(--spacing-2xl) 0;
+    background: linear-gradient(135deg, var(--color-bg-dark) 0%, #1A2332 100%);
+    color: white;
+}
+
+.executive-hero {
+    text-align: center;
+    padding: var(--spacing-2xl) 0;
+    margin-bottom: var(--spacing-2xl);
+}
+
+.executive-title {
+    font-size: 3.5rem;
+    font-weight: 700;
+    margin-bottom: var(--spacing-md);
+    color: white;
+    letter-spacing: -0.04em;
+    line-height: 1.1;
+}
+
+.executive-subtitle {
+    font-size: 1.3rem;
+    color: var(--color-text-secondary);
+    font-weight: 400;
+}
+
+.executive-features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: var(--spacing-lg);
+    margin-bottom: var(--spacing-2xl);
+}
+
+.exec-feature {
+    background: var(--color-bg-card);
+    padding: var(--spacing-xl);
+    border-radius: var(--radius-lg);
+    text-align: center;
+    transition: all 0.3s;
+    border: 1px solid rgba(255,255,255,0.08);
+}
+
+.exec-feature:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-md);
+}
+
+.exec-feature:nth-child(1) {
+    border-top: 3px solid var(--color-teal);
+}
+
+.exec-feature:nth-child(2) {
+    border-top: 3px solid var(--color-coral);
+}
+
+.exec-feature:nth-child(3) {
+    border-top: 3px solid var(--color-yellow);
+}
+
+.exec-feature:nth-child(4) {
+    border-top: 3px solid var(--color-mint);
+}
+
+.exec-feature i {
+    font-size: 2.5rem;
+    margin-bottom: var(--spacing-md);
+}
+
+.exec-feature:nth-child(1) i { color: var(--color-teal); }
+.exec-feature:nth-child(2) i { color: var(--color-coral); }
+.exec-feature:nth-child(3) i { color: var(--color-yellow); }
+.exec-feature:nth-child(4) i { color: var(--color-mint); }
+
+.exec-feature h3 {
+    font-size: 1.3rem;
+    margin-bottom: var(--spacing-sm);
+    font-weight: 600;
+    color: var(--color-text);
+}
+
+.exec-feature p {
+    color: var(--color-text-secondary);
+    line-height: 1.6;
+}
+
+.executive-offers {
+    background: var(--color-bg-card);
+    padding: var(--spacing-2xl);
+    border-radius: var(--radius-xl);
+    margin-bottom: var(--spacing-2xl);
+    border: 1px solid rgba(255,255,255,0.08);
+}
+
+.exec-offers-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+    gap: var(--spacing-xl);
+    margin-top: var(--spacing-2xl);
+}
+
+.exec-offer-card {
+    background: var(--color-bg-dark);
+    padding: var(--spacing-2xl);
+    border-radius: var(--radius-lg);
+    border: 1px solid rgba(255,255,255,0.1);
+    position: relative;
+    transition: all 0.3s;
+}
+
+.exec-offer-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-lg);
+}
+
+.exec-offer-card.premium {
+    border-color: rgba(201,165,90,0.5);
+    border-width: 2px;
+    border-top-width: 4px;
+    border-top-color: var(--color-gold);
+}
+
+.exec-badge {
+    position: absolute;
+    top: -14px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: var(--color-gold);
+    color: var(--color-bg-dark);
+    padding: 8px 24px;
+    border-radius: var(--radius-sm);
+    font-weight: 700;
+    font-size: 0.75rem;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+}
+
+.exec-offer-card h3 {
+    text-align: center;
+    font-size: 1.75rem;
+    color: var(--color-text);
+    margin-bottom: var(--spacing-md);
+    font-weight: 700;
+    letter-spacing: -0.02em;
+}
+
+.exec-price {
+    text-align: center;
+    font-size: 2.75rem;
+    font-weight: 700;
+    color: var(--color-mint);
+    margin: var(--spacing-md) 0;
+    letter-spacing: -0.03em;
+}
+
+.exec-offer-card.premium .exec-price {
+    color: var(--color-gold);
+}
+
+.exec-duration {
+    text-align: center;
+    color: var(--color-text-secondary);
+    margin-bottom: var(--spacing-xl);
+    font-size: 1.05rem;
+    font-weight: 500;
+}
+
+.exec-includes {
+    list-style: none;
+    margin-bottom: var(--spacing-2xl);
+}
+
+.exec-includes li {
+    padding: 14px 0;
+    padding-left: 32px;
+    position: relative;
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+    font-size: 0.95rem;
+    color: var(--color-text-secondary);
+}
+
+.exec-includes li:last-child {
+    border-bottom: none;
+}
+
+.exec-includes li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: var(--color-mint);
+    font-weight: 700;
+    font-size: 1.2rem;
+}
+
+.exec-offer-card.premium .exec-includes li::before {
+    color: var(--color-gold);
+}
+
+.executive-testimonials {
+    background: var(--color-bg-card);
+    padding: var(--spacing-2xl);
+    border-radius: var(--radius-xl);
+    margin-bottom: var(--spacing-2xl);
+    border: 1px solid rgba(255,255,255,0.08);
+}
+
+.testimonials-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: var(--spacing-lg);
+    margin-top: var(--spacing-lg);
+}
+
+.testimonial-card {
+    background: var(--color-bg-dark);
+    padding: var(--spacing-xl);
+    border-radius: var(--radius-md);
+    border: 1px solid rgba(255,255,255,0.08);
+    border-left: 3px solid var(--color-gold);
+}
+
+.testimonial-text {
+    font-style: italic;
+    margin-bottom: var(--spacing-md);
+    font-size: 1.05rem;
+    line-height: 1.7;
+    color: var(--color-text-secondary);
+}
+
+.testimonial-author {
+    text-align: right;
+    font-weight: 600;
+    color: var(--color-gold);
+}
+
+.executive-cta {
+    text-align: center;
+    background: var(--color-bg-card);
+    padding: var(--spacing-2xl);
+    border-radius: var(--radius-xl);
+    border: 2px solid var(--color-gold);
+}
+
+.executive-cta h2 {
+    font-size: 2rem;
+    margin-bottom: var(--spacing-md);
+    color: var(--color-gold);
+    font-weight: 700;
+    letter-spacing: -0.02em;
+}
+
+.executive-cta p {
+    font-size: 1.15rem;
+    margin-bottom: var(--spacing-xl);
+    color: var(--color-text-secondary);
+    line-height: 1.6;
+}
+
+.btn-large {
+    padding: 18px 48px;
+    font-size: 1.1rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .executive-title {
+        font-size: 2.5rem;
+    }
+    
+    .executive-subtitle {
+        font-size: 1.1rem;
+    }
+    
+    .exec-offers-grid,
+    .testimonials-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .executive-wrapper {
+        padding: var(--spacing-lg) 0;
+    }
+    
+    .executive-offers {
+        padding: var(--spacing-lg);
+    }
+    
+    .exec-offer-card {
+        padding: var(--spacing-lg);
+    }
+    
+    .executive-cta h2 {
+        font-size: 1.75rem;
+    }
+}

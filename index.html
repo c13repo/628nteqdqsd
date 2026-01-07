@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nores Therapy - Thérapie Psychologique & Coaching | معالج نفسي وكوتش</title>
+    <meta name="description" content="Thérapie psychologique et coaching professionnel. معالج نفسي وكوتش - Plus de 550K personnes nous font confiance sur Instagram, TikTok et YouTube.">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/qcm.css">
+    <link rel="stylesheet" href="css/booking-dashboard.css">
+    <link rel="stylesheet" href="css/executive.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Naskh+Arabic:wght@400;500;600;700&family=Cairo:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Language Selector (Fixed Position) -->
+    <div class="language-selector">
+        <button class="lang-btn" data-lang="fr">🇫🇷 FR</button>
+        <button class="lang-btn" data-lang="ar">🇸🇦 AR</button>
+        <button class="lang-btn active" data-lang="darija">🇲🇦 Darija</button>
+        <button class="lang-btn" data-lang="en">🇬🇧 EN</button>
+    </div>
+
+    <!-- Header -->
+    <header class="main-header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <h1>Nores Therapy</h1>
+                    <p class="subtitle" data-i18n="header.subtitle">معالج نفسي وكوتش • Thérapeute & Coach</p>
+                </div>
+                <nav class="main-nav">
+                    <a href="#" class="nav-link" data-i18n="nav.home">Accueil</a>
+                    <a href="#formations" class="nav-link" data-i18n="nav.formations">Formations</a>
+                    <a href="#about" class="nav-link" data-i18n="nav.about">À propos</a>
+                    <a href="#" onclick="showDashboard(); return false;" class="nav-link" data-i18n="nav.dashboard">Mon Espace</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Home Page -->
+    <main class="home-page" id="homePage">
+        <!-- Promotions Banner -->
+        <section class="promotions-banner">
+            <div class="container">
+                <div class="promotions-content">
+                    <div class="promo-item">
+                        <i class="fas fa-tag"></i>
+                        <span><strong>-20%</strong> <span data-i18n="promo.first_session">sur la première séance</span></span>
+                    </div>
+                    <div class="promo-item highlight">
+                        <i class="fas fa-gift"></i>
+                        <span><strong>Offre spéciale</strong> <span data-i18n="promo.pack">Pack 5 séances</span></span>
+                    </div>
+                    <div class="promo-item">
+                        <i class="fas fa-star"></i>
+                        <span><strong>Gratuit</strong> <span data-i18n="promo.assessment">Évaluation complète</span></span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container">
+                <h2 class="hero-title" data-i18n="hero.title">Bienvenue sur Nores Therapy</h2>
+                <p class="hero-subtitle" data-i18n="hero.subtitle">Transformation par PNL, Hypnose et Thérapie Systémique</p>
+                
+                <div class="entry-paths">
+                    <h3 class="section-title" data-i18n="hero.how_to_start">🎯 Comment souhaitez-vous commencer ?</h3>
+                    
+                    <!-- Quick Booking Path -->
+                    <div class="path-card quick-booking">
+                        <div class="path-icon">⚡</div>
+                        <h4 data-i18n="path.quick.title">RÉSERVATION RAPIDE</h4>
+                        <p data-i18n="path.quick.desc">J'ai besoin d'une séance maintenant</p>
+                        <button class="btn btn-primary" onclick="showQuickBooking()" data-i18n="path.quick.btn">📅 Réserver directement</button>
+                        <div class="path-info">
+                            <span class="price" id="quickBookingPrice">699 DH</span>
+                            <span data-i18n="path.quick.availability">Disponibilités immédiates</span>
+                        </div>
+                    </div>
+
+                    <!-- Complete Assessment Path -->
+                    <div class="path-card complete-assessment">
+                        <div class="path-icon">📋</div>
+                        <h4 data-i18n="path.assessment.title">ÉVALUATION COMPLÈTE</h4>
+                        <p data-i18n="path.assessment.desc">Je veux d'abord faire un bilan de ma situation</p>
+                        <button class="btn btn-secondary" onclick="startQCM()" data-i18n="path.assessment.btn">Commencer le questionnaire</button>
+                        <div class="path-info">
+                            <span class="badge" data-i18n="path.assessment.recommended">✓ Recommandé pour un suivi optimal</span>
+                        </div>
+                    </div>
+
+                    <!-- Executive Path -->
+                    <div class="path-card executive">
+                        <div class="path-icon">💼</div>
+                        <h4 data-i18n="path.executive.title">ESPACE PROFESSIONNEL</h4>
+                        <p data-i18n="path.executive.desc">CEO, Managers, Leaders</p>
+                        <button class="btn btn-premium" onclick="showExecutive()" data-i18n="path.executive.btn">Découvrir l'offre Executive</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Subscription Tiers -->
+        <section class="subscription-tiers" id="subscriptions">
+            <div class="container">
+                <h3 class="section-title" data-i18n="tiers.title">💎 Nos Offres</h3>
+                <div class="tiers-grid">
+                    <!-- Free Tier -->
+                    <div class="tier-card free">
+                        <div class="tier-header">
+                            <h4 data-i18n="tier.free.name">Gratuit</h4>
+                            <div class="tier-price">
+                                <span class="price">0 <span class="currency" id="freeCurrency">DH</span></span>
+                            </div>
+                        </div>
+                        <ul class="tier-features">
+                            <li><i class="fas fa-check"></i> <span data-i18n="tier.free.feat1">QCM & diagnostics</span></li>
+                            <li><i class="fas fa-check"></i> <span data-i18n="tier.free.feat2">Mini-diagnostics personnalisés</span></li>
+                            <li><i class="fas fa-check"></i> <span data-i18n="tier.free.feat3">3 textes motivants/semaine</span></li>
+                        </ul>
+                        <button class="btn btn-outline" onclick="startQCM()" data-i18n="tier.free.btn">Commencer gratuitement</button>
+                    </div>
+
+                    <!-- Premium Tier -->
+                    <div class="tier-card premium">
+                        <div class="tier-badge" data-i18n="tier.premium.badge">Populaire</div>
+                        <div class="tier-header">
+                            <h4 data-i18n="tier.premium.name">Premium</h4>
+                            <div class="tier-price">
+                                <span class="price"><span id="premiumPrice">149</span> <span class="currency" id="premiumCurrency">DH</span></span>
+                                <span class="period" data-i18n="tier.period">/mois</span>
+                            </div>
+                        </div>
+                        <ul class="tier-features">
+                            <li><i class="fas fa-check"></i> <span data-i18n="tier.premium.feat1">Tout du gratuit +</span></li>
+                            <li><i class="fas fa-check"></i> 🍽️ <span data-i18n="tier.premium.feat2">Suivi alimentaire</span></li>
+                            <li><i class="fas fa-check"></i> 🏃 <span data-i18n="tier.premium.feat3">Suivi exercices physiques</span></li>
+                            <li><i class="fas fa-check"></i> 💪 <span data-i18n="tier.premium.feat4">Encouragements quotidiens</span></li>
+                            <li><i class="fas fa-check"></i> 📖 <span data-i18n="tier.premium.feat5">Textes thérapeutiques</span></li>
+                            <li><i class="fas fa-check"></i> 📊 <span data-i18n="tier.premium.feat6">Graphiques progression</span></li>
+                            <li><i class="fas fa-check"></i> 👥 <span data-i18n="tier.premium.feat7">Groupe Telegram</span></li>
+                        </ul>
+                        <button class="btn btn-primary" onclick="selectTier('premium')" data-i18n="tier.premium.btn">Passer à Premium</button>
+                    </div>
+
+                    <!-- Premium+ Tier -->
+                    <div class="tier-card premium-plus">
+                        <div class="tier-badge gold" data-i18n="tier.plus.badge">Meilleure valeur</div>
+                        <div class="tier-header">
+                            <h4 data-i18n="tier.plus.name">Premium+ Formations</h4>
+                            <div class="tier-price">
+                                <span class="price"><span id="premiumPlusPrice">299</span> <span class="currency" id="premiumPlusCurrency">DH</span></span>
+                                <span class="period" data-i18n="tier.period">/mois</span>
+                            </div>
+                        </div>
+                        <ul class="tier-features">
+                            <li><i class="fas fa-check"></i> <span data-i18n="tier.plus.feat1">Tout du Premium +</span></li>
+                            <li><i class="fas fa-check"></i> 🎬 <span data-i18n="tier.plus.feat2">36+ vidéos exclusives (10h+)</span></li>
+                            <li><i class="fas fa-check"></i> 🎓 <span data-i18n="tier.plus.feat3">Certificat de formation</span></li>
+                            <li><i class="fas fa-check"></i> 📚 <span data-i18n="tier.plus.feat4">Ressources PDF</span></li>
+                            <li><i class="fas fa-check"></i> 🎬 <span data-i18n="tier.plus.feat5">Masterclass lives</span></li>
+                            <li><i class="fas fa-check"></i> 👥 <span data-i18n="tier.plus.feat6">Groupe VIP exclusif</span></li>
+                            <li><i class="fas fa-check"></i> 💬 <span data-i18n="tier.plus.feat7">Support prioritaire</span></li>
+                            <li><i class="fas fa-check"></i> 🆕 <span data-i18n="tier.plus.feat8">2-3 nouvelles vidéos/mois</span></li>
+                        </ul>
+                        <button class="btn btn-gold" onclick="selectTier('premium-plus')" data-i18n="tier.plus.btn">Passer à Premium+</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about-section" id="about">
+            <div class="container">
+                <h3 class="section-title" data-i18n="about.title">🌟 Pourquoi Nores Therapy ?</h3>
+                <div class="about-content">
+                    <div class="about-card">
+                        <i class="fas fa-brain"></i>
+                        <h4 data-i18n="about.expertise.title">Triple Expertise</h4>
+                        <p data-i18n="about.expertise.desc">PNL, Hypnose et Thérapie Systémique pour des résultats rapides et durables</p>
+                    </div>
+                    <div class="about-card">
+                        <i class="fas fa-users"></i>
+                        <h4 data-i18n="about.community.title">Communauté de 550K+</h4>
+                        <p data-i18n="about.community.desc">Des milliers de transformations sur Instagram, TikTok et YouTube</p>
+                    </div>
+                    <div class="about-card">
+                        <i class="fas fa-video"></i>
+                        <h4 data-i18n="about.content.title">Contenu Premium</h4>
+                        <p data-i18n="about.content.desc">Formations vidéo exclusives avec storytelling captivant</p>
+                    </div>
+                    <div class="about-card">
+                        <i class="fas fa-chart-line"></i>
+                        <h4 data-i18n="about.tracking.title">Suivi Personnalisé</h4>
+                        <p data-i18n="about.tracking.desc">Outils de suivi quotidien et graphiques de progression</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Social Links -->
+        <section class="social-links">
+            <div class="container">
+                <h3 class="section-title" data-i18n="social.title">📱 Rejoignez notre communauté</h3>
+                <div class="social-buttons">
+                    <a href="https://www.instagram.com/nores_show" target="_blank" class="social-btn instagram">
+                        <i class="fab fa-instagram"></i>
+                        <span>Instagram - 300K</span>
+                    </a>
+                    <a href="https://www.tiktok.com/@nores.show" target="_blank" class="social-btn tiktok">
+                        <i class="fab fa-tiktok"></i>
+                        <span>TikTok - 100K</span>
+                    </a>
+                    <a href="https://www.youtube.com/@nores_show" target="_blank" class="social-btn youtube">
+                        <i class="fab fa-youtube"></i>
+                        <span>YouTube - 150K</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- QCM Container (Hidden by default) -->
+    <div id="qcmContainer" class="page-container" style="display: none;">
+        <!-- QCM content will be injected here -->
+    </div>
+
+    <!-- Quick Booking Container -->
+    <div id="quickBookingContainer" class="page-container" style="display: none;">
+        <!-- Quick booking content will be injected here -->
+    </div>
+
+    <!-- Executive Container -->
+    <div id="executiveContainer" class="page-container" style="display: none;">
+        <!-- Executive content will be injected here -->
+    </div>
+
+    <!-- Dashboard Container -->
+    <div id="dashboardContainer" class="page-container" style="display: none;">
+        <!-- Dashboard content will be injected here -->
+    </div>
+
+    <!-- Bottom Navigation (Mobile-style) -->
+    <nav class="bottom-nav">
+        <div class="bottom-nav-content">
+            <a href="#" class="bottom-nav-item active" onclick="showHome(); return false;">
+                <i class="fas fa-home"></i>
+                <span data-i18n="nav.home">Accueil</span>
+            </a>
+            <a href="#formations" class="bottom-nav-item" onclick="showFormations(); return false;">
+                <i class="fas fa-graduation-cap"></i>
+                <span data-i18n="nav.formations">Formations</span>
+            </a>
+            <a href="#" class="bottom-nav-item" onclick="showQuickBooking(); return false;">
+                <i class="fas fa-calendar-plus"></i>
+                <span>Réserver</span>
+            </a>
+            <a href="#" class="bottom-nav-item" onclick="showDashboard(); return false;">
+                <i class="fas fa-user-circle"></i>
+                <span data-i18n="nav.dashboard">Mon Espace</span>
+            </a>
+        </div>
+    </nav>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <p>&copy; 2026 Nores Therapy. <span data-i18n="footer.rights">Tous droits réservés.</span></p>
+            <p data-i18n="footer.confidentiality">✓ Confidentialité totale • Secret professionnel</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/translations.js"></script>
+    <script src="js/currency.js"></script>
+    <script src="js/app.js"></script>
+    <script src="js/qcm.js"></script>
+    <script src="js/booking.js"></script>
+    <script src="js/executive.js"></script>
+    <script src="js/dashboard.js"></script>
+</body>
+</html>
